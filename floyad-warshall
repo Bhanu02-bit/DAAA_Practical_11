@@ -14,7 +14,6 @@ def floyd_warshall(graph):
     return dist
 
 
-# Example adjacency matrix (0 = diagonal, INF = no direct edge)
 graph = [
     [0,   5,   INF, 10],
     [INF, 0,   3,   INF],
